@@ -23,6 +23,8 @@ Git Central adds a terminal-styled panel to the VS Code sidebar. Open a folder, 
 - Confirmation dialogs before anything destructive
 - No shell is used to run commands, so commit messages and URLs are never run as code
 
+Plus! It has an awesome retro terminal aesthetic going on for it!
+
 ## $ buttons 🔋
 
 | Button | What it runs |
