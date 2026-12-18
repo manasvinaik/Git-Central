@@ -48,7 +48,7 @@ Plus! It has an awesome retro terminal aesthetic going on for it!
 
 ## $ install 🍵
 
-**From the Marketplace**
+**From the Marketplace** (not currently available)
 1. Open the Extensions panel (`Ctrl+Shift+X`)
 2. Search for **Git Central**
 3. Click **Install**, then click the terminal icon in the activity bar
