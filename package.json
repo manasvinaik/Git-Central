@@ -1,0 +1,39 @@
+{
+  "name": "retro-git-buttons",
+  "displayName": "Git Central",
+  "description": "A retro green-terminal sidebar with one-click git buttons: init, connect remote, add, commit, push, pull, branches, rebase, remove repo.",
+  "version": "0.0.5",
+  "publisher": "MMN",
+  "license": "MIT",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["SCM Providers", "Other"],
+  "keywords": ["git", "buttons", "terminal", "retro", "beginner"],
+  "main": "./out/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        { "id": "retroGit", "title": "Git Central", "icon": "media/icon.svg" }
+      ]
+    },
+    "views": {
+      "retroGit": [
+        { "type": "webview", "id": "retroGit.panel", "name": "Console" }
+      ]
+    },
+    "commands": [
+      { "command": "retroGit.refresh", "title": "Git Central: Refresh" }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "vscode:prepublish": "npm run compile",
+    "package": "vsce package --allow-missing-repository"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^3.0.0",
+    "typescript": "^5.3.0"
+  }
+}
