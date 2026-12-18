@@ -1,32 +1,20 @@
 <div align="center">
 
-```
- ┌──────────────────────────────────────────┐
- │                                          │
- │   $ git-central_                         │
- │                                          │
- │   one-click git cmds                     |
- |   in a cohesive retro terminal         |
- │                                          │
- └──────────────────────────────────────────┘
-```
+# $ git central 🧩
 
 **Stop memorizing git commands. Just click em.**
 Every button shows the real command it runs, so you learn while you work.
 
 </div>
 
-&nbsp;
 
-## $ screenshots
+## $ screenshots 🍋‍🟩
 
 | the console | git init | functions | Working Demo |
 |:---:|:---:|:---:|:---:|
 | <img src="media/s1.png" width="260" alt="Git Central console panel"> | <img src="media/s2.png" width="260" alt="Git Repo Initiated"> | <img src="media/s3.png" width="260" alt="Functions of the extension"> | <img src="media/s4.png" width="260" alt="Working Demo"> |
 
-&nbsp;
-
-## $ what it does
+## $ what it does 🌿
 
 Git Central adds a terminal-styled panel to the VS Code sidebar. Open a folder, click the icon, and use the buttons. The output log stays pinned at the bottom and shows each command and what git said back.
 
@@ -35,9 +23,7 @@ Git Central adds a terminal-styled panel to the VS Code sidebar. Open a folder, 
 - Confirmation dialogs before anything destructive
 - No shell is used to run commands, so commit messages and URLs are never run as code
 
-&nbsp;
-
-## $ buttons
+## $ buttons 🔋
 
 | Button | What it runs |
 |---|---|
@@ -57,9 +43,8 @@ Git Central adds a terminal-styled panel to the VS Code sidebar. Open a folder, 
 | `git status` | `git status --short --branch` |
 | `git log` | `git log --oneline --graph -n 15` |
 
-&nbsp;
 
-## $ install
+## $ install 🍵
 
 **From the Marketplace**
 1. Open the Extensions panel (`Ctrl+Shift+X`)
@@ -71,24 +56,19 @@ Git Central adds a terminal-styled panel to the VS Code sidebar. Open a folder, 
 2. Extensions panel, then the `...` menu, then **Install from VSIX...**
 3. Pick the file and reload the window
 
-&nbsp;
-
-## $ requirements
+## $ requirements ☘️
 
 - [Git](https://git-scm.com) installed and on your PATH
 - A signed-in GitHub account (or other host) if you want to push and pull, set up the same way you would for git in a terminal
 
-&nbsp;
-
-## $ notes
+## $ notes 🍏
 
 - Works on the first folder in your workspace
 - Rebasing a branch you already pushed changes its history, so the next push will be rejected. Rebase branches you have not pushed yet
 - There is no force-push button on purpose, since it can overwrite other people's work
+- This project is an on-going work. I will be adding more git features as and when possible.
 
-&nbsp;
-
-## $ development
+## $ development 🥝
 
 ```bash
 git clone <this repo>
@@ -107,8 +87,6 @@ npm run package
 
 The UI lives in `media/panel.css` and `media/panel.js`. The git logic is in `src/extension.ts`.
 
-&nbsp;
-
-## $ license
+## $ license 🦠
 
 MIT. See [LICENSE](LICENSE).
